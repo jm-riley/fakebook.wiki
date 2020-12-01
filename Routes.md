@@ -31,6 +31,16 @@
 - render `post.pug`
 - template variables needed: post (include post comments)
 
+## `GET /posts/:id/edit`
+- renders `edit-post.pug`
+- template variables needed: post
+- form action: '/posts/:id/edit'
+- form method: 'POST'
+
+## `POST /posts/:id/edit`
+- updates specific post
+- redirects to `/posts/postId`
+
 ## `POST /api/posts/:id/likes`
 - creates a new like with postId === req.params.id && userId === currentUser.id (res.locals.user.id?)
 - route will be hit when a user clicks the like button underneath a specific post, triggering a fetch request
